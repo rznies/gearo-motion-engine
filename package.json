@@ -5,9 +5,12 @@
   "description": "Programmatic UI video & product demo engine for Gearo AI — rendering high-fidelity interactive browser chrome, industrial equipment mockups, and B2B motion graphics.",
   "scripts": {
     "start": "remotion preview src/index.ts",
-    "build": "remotion render src/index.ts GearoPromo out/gearo-promo.mp4",
-    "render:vertical": "remotion render src/index.ts GearoPromoVertical out/gearo-vertical.mp4",
-    "render:still": "remotion still src/index.ts GearoPromo out/still.png",
+    "build": "remotion render src/index.ts GearoProductPromoLandscape out/gearo-promo-16x9.mp4",
+    "render:landscape": "remotion render src/index.ts GearoProductPromoLandscape out/gearo-promo-16x9.mp4",
+    "render:vertical": "remotion render src/index.ts GearoProductPromoVertical out/gearo-promo-9x16.mp4",
+    "bundle": "remotion bundle src/index.ts --out-dir build",
+    "render:bundle": "remotion render build GearoProductPromoLandscape out/gearo-promo-16x9.mp4",
+    "render:still": "remotion still src/index.ts GearoProductPromoLandscape out/still.png",
     "typecheck": "tsc --noEmit",
     "lint": "tsc --noEmit"
   },

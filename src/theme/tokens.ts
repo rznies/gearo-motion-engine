@@ -8,11 +8,12 @@ export const GEARO_BRAND = {
     primary: '#E85D24', // Industrial Orange
     primaryHover: '#D44F18',
     primaryLight: '#FFF4EE', // Soft Orange Tint
-    dark: '#1A1A1A', // Charcoal Header/Text
-    darkCard: '#242424',
-    background: '#FFFFFF',
-    surface: '#F8F9FA',
-    border: '#E5E7EB',
+    dark: '#111315', // Rich Deep Industrial Charcoal
+    darkCard: '#1A1D20',
+    darkBorder: '#2A2E33',
+    background: '#0D0E10',
+    surface: '#16191D',
+    border: '#2A2E33',
     blue: '#1E6AC7', // Tech Blue
     green: '#10B981', // Verified Badge Green
     red: '#EF4444',
@@ -27,8 +28,8 @@ export const GEARO_BRAND = {
 };
 
 export const VIDEO_CONFIG = {
-  fps: 60,
-  durationInFrames: 60 * 35, // 35 seconds @ 60fps
+  fps: 30,
+  durationInFrames: 630, // 21 seconds @ 30fps
   width: 1920,
   height: 1080,
   vertical: {
