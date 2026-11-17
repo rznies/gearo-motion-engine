@@ -1,0 +1,33 @@
+{
+  "name": "gearo-motion-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Programmatic UI video & product demo engine for Gearo AI — rendering high-fidelity interactive browser chrome, industrial equipment mockups, and B2B motion graphics.",
+  "scripts": {
+    "start": "remotion preview src/index.ts",
+    "build": "remotion render src/index.ts GearoPromo out/gearo-promo.mp4",
+    "render:vertical": "remotion render src/index.ts GearoPromoVertical out/gearo-vertical.mp4",
+    "render:still": "remotion still src/index.ts GearoPromo out/still.png",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.260",
+    "@remotion/player": "^4.0.260",
+    "@remotion/tailwind": "^4.0.260",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.16.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.260",
+    "tailwind-merge": "^2.5.4"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15",
+    "typescript": "^5.6.3"
+  }
+}
