@@ -21,7 +21,7 @@ export const OutroCTAScene: React.FC = () => {
     <div className="relative w-full h-full bg-[#0D0E10] text-white flex flex-col items-center justify-center p-12 overflow-hidden select-none font-sans">
       {/* Background radial glow */}
       <div
-        className="absolute w-[900px] h-[600px] rounded-full pointer-events-none blur-[150px] opacity-25"
+        className="absolute w-[900px] h-[600px] rounded-full pointer-events-none  opacity-25"
         style={{
           background: 'radial-gradient(circle, #E85D24 0%, transparent 70%)',
           transform: `scale(${interpolate(frame, [0, 120], [1, 1.1])})`,

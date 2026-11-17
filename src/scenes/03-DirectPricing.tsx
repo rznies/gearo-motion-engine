@@ -18,7 +18,7 @@ export const DirectPricingScene: React.FC = () => {
     <div className="relative w-full h-full bg-[#0D0E10] text-white flex flex-col items-center justify-center p-12 overflow-hidden select-none font-sans">
       {/* Background glow */}
       <div
-        className="absolute w-[1000px] h-[500px] rounded-full pointer-events-none blur-[150px] opacity-20"
+        className="absolute w-[1000px] h-[500px] rounded-full pointer-events-none  opacity-20"
         style={{
           background: 'radial-gradient(circle, #E85D24 0%, transparent 70%)',
           transform: 'translateY(-50px)',

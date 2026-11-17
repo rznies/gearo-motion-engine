@@ -29,7 +29,7 @@ export const HookScene: React.FC = () => {
 
       {/* Atmospheric Orange Glow */}
       <div
-        className="absolute w-[800px] h-[500px] rounded-full pointer-events-none blur-[140px] opacity-25"
+        className="absolute w-[800px] h-[500px] rounded-full pointer-events-none  opacity-25"
         style={{
           background: 'radial-gradient(circle, #E85D24 0%, transparent 70%)',
           transform: `translateY(${interpolate(frame, [0, 90], [20, -20])}px)`,

@@ -56,7 +56,7 @@ export const CatalogSearchScene: React.FC = () => {
     <div className="relative w-full h-full bg-[#0D0E10] flex items-center justify-center p-8 overflow-hidden select-none">
       {/* Background radial glow */}
       <div
-        className="absolute w-[900px] h-[600px] rounded-full pointer-events-none blur-[140px] opacity-20"
+        className="absolute w-[900px] h-[600px] rounded-full pointer-events-none  opacity-20"
         style={{ background: 'radial-gradient(circle, #E85D24 0%, transparent 70%)' }}
       />
 
