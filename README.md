@@ -124,6 +124,20 @@ npm run render:still
 
 ---
 
+## Landing Page
+
+A dependency-free, responsive Gearo AI landing page is available in [`landing-page/`](landing-page/). It includes an interactive machine showcase, accessible procurement tabs, and a WhatsApp quotation flow.
+
+To preview it locally from the repository root:
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open `http://127.0.0.1:8000/landing-page/` in a browser. The existing Remotion compositions are unchanged.
+
+---
+
 ## 📄 License
 
 MIT © [Gearo AI](https://gearo.ai) & Contributors.
